@@ -7,7 +7,8 @@
 </head>
 <body>
     <form>
-        <label for="gender"><b>Gender:</b></label><br>
+       <fieldset>
+         <label for="gender"><b>Gender:</b></label><br>
             <input type="radio" name="gender" value="male"> Male
             <input type="radio" name="gender" value="female"> Female
             <input type="radio" name="gender" value="other"> Other
@@ -17,7 +18,9 @@
             <option value="bba">BBA</option>
             <option value="bca">BCA</option>
             <option value="bsc_csit">BSc CSIT</option>
-        </select><br><br>
+        </select><br>
+       </fieldset>
+        <br>
         <!--hidden input-->
         <input type="123456" name="userID" hidden>
         <label for="description"><b>Description:</b></label><br>
@@ -28,7 +31,7 @@
          <!--Age Selecter-->
         <label for="age"><b>Select your age:</b></label><br>
         <input type="range" name="age" min="0" max="100">
-        <output id="age-slider-out">40</output><br><br>
+        <output id="age-slider-out">40</output><br>
         <input type="submit" value="register"><br>
        
 
