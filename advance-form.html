@@ -7,13 +7,39 @@
 </head>
 <body>
     <form>
-        <label for="gender"</label><br>
+        <label for="gender"><b>Gender:</b></label><br>
             <input type="radio" name="gender" value="male"> Male
             <input type="radio" name="gender" value="female"> Female
             <input type="radio" name="gender" value="other"> Other
         <br>
-        <input type="submit" value="register">
+        <label for="Faculty"><b>Faculty:</b></label><br>
+        <select name="Faculty">
+            <option value="bba">BBA</option>
+            <option value="bca">BCA</option>
+            <option value="bsc_csit">BSc CSIT</option>
+        </select><br><br>
+        <!--hidden input-->
+        <input type="123456" name="userID" hidden>
+        <label for="description"><b>Description:</b></label><br>
+        <textarea name="description" rows="5" cols="30" placeholder="Enter your description here"></textarea><br><br>
+        <!--file upload-->
+        <label for="file"><b>Upload File:</b></label><br>
+        <input type="file" accepts=" .jpg .png .jpeg" name="file"><br><br>
+         <!--Age Selecter-->
+        <label for="age"><b>Select your age:</b></label><br>
+        <input type="range" name="age" min="0" max="100">
+        <output id="age-slider-out">40</output><br><br>
+        <input type="submit" value="register"><br>
+       
+
     </form>
+    <script>
+     let ageSlider = document.querySelector('input[type="range"]');
+     let ageOutput = document.getElementById('age-slider-out');
+     ageSlider.addEventListener('input', () => {
+         ageOutput.textContent = ageSlider.value;
+     });
+    </script>
     
 </body>
 </html>
